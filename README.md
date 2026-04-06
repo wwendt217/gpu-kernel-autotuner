@@ -2,10 +2,6 @@
 
 Cross-architecture CUDA kernel autotuner with an inline annotation language for parameter search, roofline performance modeling, and Bayesian optimization across NVIDIA and AMD GPUs.
 
-**[Live demo](https://yourusername.github.io/gpu-kernel-autotuner)**
-
-![screenshot](screenshot.png)
-
 ## What it does
 
 Write a CUDA kernel with `?PARAM` annotations and `@directives`, draw your GPU architecture, click **▶ Run Tuner**. The tool searches the parameter space analytically — predicting TFLOP/s, occupancy, and memory vs compute bound for each configuration — without needing physical hardware.
